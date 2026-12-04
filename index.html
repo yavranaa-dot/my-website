@@ -1,10 +1,55 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>Yavranaa's Website</title>
+  <title>Yavranaa</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      font-family: Arial, sans-serif;
+      color: white;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 40px;
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+      max-width: 400px;
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 32px;
+      color: #38bdf8;
+    }
+    p {
+      color: #cbd5e1;
+      line-height: 1.6;
+    }
+    a.btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 24px;
+      background: #38bdf8;
+      color: #0f172a;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 10px;
+    }
+    a.btn:hover {
+      background: #7dd3fc;
+    }
+  </style>
 </head>
-<body style="font-family: Arial; text-align: center; margin-top: 80px; background-color: #f4f4f9;">
-  <h1>Hello World! 👋</h1>
-  <p>Welcome to <strong>Yavranaa's</strong> very first website on GitHub.</p>
+<body>
+  <div class="card">
+    <h1>Hey, I'm Yavranaa 👋</h1>
+    <p>Welcome to my corner of the internet. Currently learning coding and building cool things from scratch!</p>
+    <a class="btn" href="https://github.com" target="_blank">Visit My GitHub</a>
+  </div>
 </body>
 </html>
