@@ -1,55 +1,72 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>Yavranaa</title>
+  <title>Yavranaa | Links</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <style>
     body {
       margin: 0;
-      height: 100vh;
+      min-height: 100vh;
       display: flex;
       justify-content: center;
       align-items: center;
-      background: linear-gradient(135deg, #0f172a, #1e293b);
+      background: linear-gradient(135deg, #090d16, #1e293b);
       font-family: Arial, sans-serif;
       color: white;
+      padding: 20px;
     }
     .card {
-      background: rgba(255, 255, 255, 0.08);
-      padding: 40px;
-      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      padding: 36px 28px;
+      border-radius: 22px;
       text-align: center;
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
-      max-width: 400px;
+      box-shadow: 0 12px 35px rgba(0, 0, 0, 0.5);
+      width: 100%;
+      max-width: 360px;
     }
     h1 {
-      margin-top: 0;
-      font-size: 32px;
+      margin: 0 0 10px;
+      font-size: 28px;
       color: #38bdf8;
     }
     p {
       color: #cbd5e1;
-      line-height: 1.6;
+      font-size: 15px;
+      line-height: 1.5;
+      margin-bottom: 24px;
+    }
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
     }
     a.btn {
-      display: inline-block;
-      margin-top: 20px;
-      padding: 12px 24px;
-      background: #38bdf8;
-      color: #0f172a;
+      display: block;
+      padding: 13px;
+      background: rgba(56, 189, 248, 0.15);
+      border: 1px solid #38bdf8;
+      color: #ffffff;
       text-decoration: none;
       font-weight: bold;
-      border-radius: 10px;
+      border-radius: 12px;
+      transition: 0.2s;
     }
     a.btn:hover {
-      background: #7dd3fc;
+      background: #38bdf8;
+      color: #090d16;
     }
   </style>
 </head>
 <body>
   <div class="card">
     <h1>Hey, I'm Yavranaa 👋</h1>
-    <p>Welcome to my corner of the internet. Currently learning coding and building cool things from scratch!</p>
-    <a class="btn" href="https://github.com" target="_blank">Visit My GitHub</a>
+    <p>Building cool things from scratch. Check out my profiles below!</p>
+    <div class="links">
+      <a class="btn" href="https://github.com" target="_blank">💻 GitHub</a>
+      <a class="btn" href="https://instagram.com" target="_blank">📸 Instagram</a>
+      <a class="btn" href="https://youtube.com" target="_blank">▶️ YouTube</a>
+    </div>
   </div>
 </body>
 </html>
